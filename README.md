@@ -1,1 +1,10 @@
-# python-based-Learning-activity
+project 1-"https://github.com/satyasrichallagali-cmyk/project1.git",
+project 2-"https://github.com/satyasrichallagali-cmyk/project2.git",
+project 3-"https://github.com/satyasrichallagali-cmyk/project3.git",
+project 4-"https://github.com/satyasrichallagali-cmyk/project4.git",
+project 5-"https://github.com/satyasrichallagali-cmyk/project5.git",
+project 6-"https://github.com/satyasrichallagali-cmyk/project6.git",
+project 7-"https://github.com/satyasrichallagali-cmyk/project7.git", 
+project 8-"https://github.com/satyasrichallagali-cmyk/projectt-8.git",
+project 9-"https://github.com/satyasrichallagali-cmyk/project---9.git",
+project 10-"https://github.com/satyasrichallagali-cmyk/projectt-10.git"
